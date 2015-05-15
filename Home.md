@@ -9,4 +9,4 @@ To start using *Javascript Parser Extension* follow steps:
 
 ![](https://github.com/megaboich/jsparser/blob/master/site/menu_location.png)
 
-  - Discover [[List Of Functions|List-Of-Functions]] and enjoy.
+  - Discover [[Functionality Guide|Functionality-Guide]] and enjoy.
