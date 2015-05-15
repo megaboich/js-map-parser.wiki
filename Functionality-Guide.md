@@ -1,5 +1,3 @@
-##Javascript Parser Functionality Guide
- 
 ###Tree of functions
  The main panel of plugin is used to quick navigation - on double click on the function name Visual Studio set a input focus to that function.
  Main panel contains also a "Task List" section that become available if you have `//TODO:` comments in your code. 
