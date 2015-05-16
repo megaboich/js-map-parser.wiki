@@ -1,12 +1,15 @@
-### Javascript Parser Extension for Visual Studio
+This is an extension for Visual Studio for better javascript support. 
+Here the link on [[Visual Studio Gallery|http://visualstudiogallery.msdn.microsoft.com/288a2b0f-1357-47b4-8215-1134c36bdf30]] site.
 
-How to start using:
-  - Install extension.
-    * VS2010-2015: Install `*.vsix` package 
-    * VS2008: Unzip archive and copy contents to `<%userdocuments%>\Visual Studio 2008\!AddIns` folder. More instructions inside package.
-  - Restart Visual Studio.
-  - Click the item in the menu to show tool window. Menu location: "View > Other Windows > Javascript Parser"
+###Summary
+ When you are editing a extremely large javascript files it's very useful to have some set of tools to improve the performance of development process and avoid possible bugs.
+ To solve this problems I've created this extension for Visual Studio.
 
-![](https://github.com/megaboich/jsparser/blob/master/site/menu_location.png)
+ Supported versions of Visual Studio: 2008, 2010-2015.
 
-  - Discover [[Functionality Guide|Functionality-Guide]] and enjoy.
+ Current version is 4.0. [[Version History|Version-History]]
+
+![](https://github.com/megaboich/jsparser/blob/master/site/vs2010_errors_tasklist.png)
+
+Please check all functionality described here: [[Functionality Guide|Functionality-Guide]]
+
