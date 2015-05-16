@@ -1,5 +1,3 @@
-### Getting Started with Javascript Parser Extension for Visual Studio
-
   - Install extension.
     * VS2010-2015: Install `*.vsix` package 
     * VS2008: Unzip archive and copy contents to `<%userdocuments%>\Visual Studio 2008\!AddIns` folder. More instructions inside package.
