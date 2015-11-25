@@ -2,6 +2,7 @@
 * Switched parsing engine from outdated Microsoft JScript compiler to [[JInt|https://github.com/sebastienros/jint]] Parser which contains a C# port of the [[Esprima|http://esprima.org/]] Javascript parser. This is going to fix a lot of bugs and bring ES6 support.
 * Upgraded to support VS2015
 * Fixed some minor bugs
+* Changed the way as anonymous functions are showing in the tree. Logic was a bit simplified in order to clean up tree structure and remove visual noise.
 
 #####3.7 Release
   * Added setting not to show error on debugger keyword
