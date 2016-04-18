@@ -1,5 +1,13 @@
+#####4.1 Release
+* Updated UI to have ability to customize themes and font size used to display treeview.
+* Added ability to customize theme colors, so colors will not be automatically fetched from current Visual Studio theme.
+* Improved Notepad++ plugin implementation. 
+* Removed visual studio 2008 addin code.
+
 #####4.0 Release
-* Switched parsing engine from outdated Microsoft JScript compiler to [[JInt|https://github.com/sebastienros/jint]] Parser which contains a C# port of the [[Esprima|http://esprima.org/]] Javascript parser. This is going to fix a lot of bugs and bring ES6 support.
+* Switched parsing engine from outdated Microsoft JScript compiler to [JInt](https://github.com/sebastienros/jint) Parser
+ which contains a C# port of the [Esprima](http://esprima.org/) Javascript parser.
+ This is going to fix a lot of bugs and bring ES6 support.
 * Upgraded to support VS2015
 * Fixed some minor bugs
 * Changed the way as anonymous functions are showing in the tree. Logic was a bit simplified in order to clean up tree structure and remove visual noise.

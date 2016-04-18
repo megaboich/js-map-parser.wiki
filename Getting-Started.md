@@ -4,6 +4,6 @@
   - Restart Visual Studio.
   - Click the item in the menu to show tool window. Menu location: "View > Other Windows > Javascript Parser"
 
-![](https://github.com/megaboich/jsparser/blob/master/site/menu_location.png)
+![](https://raw.githubusercontent.com/megaboich/js-map-parser/master/site/menu_location.png)
 
-  - Discover [[Functionality Guide|Functionality-Guide]] and enjoy.
+  - Discover [Functionality Guide](Functionality-Guide) and enjoy.
