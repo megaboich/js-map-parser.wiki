@@ -1,3 +1,11 @@
+#####4.2 Release
+* just an N++ Plugin release
+* updated dllexport data for x64 builds
+* updated used nuget packages
+* updated ilmerge tool
+* updated to dotnet framework 4
+* appveyor.yml CI for VS2015 and VS2017
+
 #####4.1 Release
 * Updated UI to have ability to customize themes and font size used to display treeview.
 * Added ability to customize theme colors, so colors will not be automatically fetched from current Visual Studio theme.
