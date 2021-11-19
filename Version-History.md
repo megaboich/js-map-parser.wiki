@@ -1,4 +1,4 @@
-#####4.2 Release
+##### 4.2 Release
 * just an N++ Plugin release
 * updated dllexport data for x64 builds
 * updated used nuget packages
@@ -6,13 +6,13 @@
 * updated to dotnet framework 4
 * appveyor.yml CI for VS2015 and VS2017
 
-#####4.1 Release
+##### 4.1 Release
 * Updated UI to have ability to customize themes and font size used to display treeview.
 * Added ability to customize theme colors, so colors will not be automatically fetched from current Visual Studio theme.
 * Improved Notepad++ plugin implementation. 
 * Removed visual studio 2008 addin code.
 
-#####4.0 Release
+##### 4.0 Release
 * Switched parsing engine from outdated Microsoft JScript compiler to [JInt](https://github.com/sebastienros/jint) Parser
  which contains a C# port of the [Esprima](http://esprima.org/) Javascript parser.
  This is going to fix a lot of bugs and bring ES6 support.
@@ -20,16 +20,16 @@
 * Fixed some minor bugs
 * Changed the way as anonymous functions are showing in the tree. Logic was a bit simplified in order to clean up tree structure and remove visual noise.
 
-#####3.7 Release
+##### 3.7 Release
   * Added setting not to show error on debugger keyword
   * Added option to ignore code between *jsparser:off* and *jsparser:on* statements
   * Added setting to hide error notification top bar
   * Fix  Issue 36: using AJAX Toolkit ScriptManager causes false positives
   * Settings UI improved
 
-#####3.6 Release
+##### 3.6 Release
 
-#####3.5 Release
+##### 3.5 Release
   * Improved parser logic.
   * Performance optimizations.
   * Small UI improvements.
