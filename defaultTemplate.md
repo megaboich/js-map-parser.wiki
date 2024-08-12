@@ -1,3 +1,5 @@
+## defaultTemplate.js
+```cshtml
 "click()": "", {;
 "onclick():" "", {
 }
@@ -10,6 +12,7 @@
 		
 		o = [output.selectMany("100").joinItems(";")]
 	}
+
 <button onclick="write.document.innerHTML.getElementByIdclick">var adjW = {import:adjective};</button><br><br>
 <button onclick="write.document.innerHTML.getElementByIdclick">var advW = {import:adverb};</button><br><br>
 <button onclick="write.document.innerHTML.getElementByIdclick">var ai = {import:ai-text-plugin};</button><br><br>
@@ -226,9 +229,10 @@
 <button onclick="write.document.innerHTML.getElementByIdclick">var WYLOS = When you land on start;</button><br><br>
 <button onclick="write.document.innerHTML.getElementByIdclick">var wytu = Whenever you {tap|untap} one or more {permanents|[oct.selectOne]|[octst.selectOne]}, {[octxt.selectOne]|[output]};</button><br><br>
 <button onclick="write.document.innerHTML.getElementByIdclick">var X = {Reward:<p>[rewards.selectUnique(1).titleCase]|Chaos Reward:<p>[chrw.selectUnique(1).titleCase]|Item:<p>[Item.selectUnique(1).titleCase]|Encounter:<p>[E.selectUnique(1).titleCase]|Quest:<p>[q.selectUnique(1).titleCase]|Emblem:<p>[emblems.selectUnique(1).titleCase]|Weapon:<p>[CW.titleCase]|Duel:<p>[cr.titleCase]|9898-Chaos Plane:<p>[cp.titleCase]|Value Spell:<p>[CV.titleCase]|Created Spell:<p>[cnwt.titleCase] Spell<p>[CC.titleCase]: {[octxt.selectUnique(1).titleCase]|[octka.selectUnique(1).titleCase]|[octkab.selectUnique(1).titleCase]}|Generated Spell:<p>{[cnwt.titleCase]|[cnwt.titleCase] [cnwt.titleCase]} Spell:<p>[Decks.selectUnique(1).titleCase]|Health Spell<p>[HS.titleCase]|Spell:<p>[Spell.titleCase]|[ocn] Shop:<p>[qs.titleCase]|[IHF.titleCase]|[IHD.titleCase]|[cO]|[cT]};</button><br><br>
-	
+
 <write.document.innerHTML>
   getElementById() {
 	"onclick":"",
 	"clicked":"getElementById(click)"
   }
+```
